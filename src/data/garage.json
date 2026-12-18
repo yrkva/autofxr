@@ -1,0 +1,997 @@
+{
+  "asOf": "2026-12-18",
+  "car": {
+    "make": "Mazda",
+    "model": "3",
+    "generation": "BM/BN",
+    "years": "2013–2019",
+    "engine": "2.0 benzyna",
+    "powerHp": 120,
+    "displayName": "Mazda 3",
+    "specLine": "2.0 benzyna · 120 KM",
+    "vinMasked": "JMZBM•••••••4821",
+    "mileageKm": 112400,
+    "mileageUpdatedAt": "2026-12-02"
+  },
+  "advisor": {
+    "name": "Adam",
+    "role": "Twój doradca",
+    "badge": "AI",
+    "disclaimer": "Rozmawiasz z AI. Wynik może wymagać doprecyzowania."
+  },
+  "optionOrder": [
+    "aso",
+    "independent",
+    "ownParts"
+  ],
+  "jobs": [
+    {
+      "id": "brakes-front",
+      "title": "Hamulce z przodu",
+      "subtitle": "Nowe tarcze i klocki",
+      "why": "To one zatrzymują auto. Zużyte wydłużają drogę hamowania.",
+      "icon": "brakes",
+      "due": {
+        "urgency": "soon",
+        "label": "najpóźniej za ok. 9 600 km",
+        "inKm": 9600,
+        "certainty": "estimated",
+        "basis": "Klocki mają za sobą 50 400 km. Zwykle wystarczają na 40–60 tys. km, więc mogą być zużyte już teraz."
+      },
+      "wear": {
+        "usedPercent": 84,
+        "kmSinceLast": 50400,
+        "lastChangedAtKm": 62000,
+        "typicalLifeKm": {
+          "min": 40000,
+          "max": 60000
+        },
+        "certainty": "estimated"
+      },
+      "parts": [
+        {
+          "id": "discs",
+          "name": "Tarcze hamulcowe, przód",
+          "plainName": "Metalowe tarcze, które ściskają klocki",
+          "brand": "TRW",
+          "partNumber": "DF6661S",
+          "quantityLabel": "komplet, 2 szt.",
+          "price": 349.74,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        },
+        {
+          "id": "pads",
+          "name": "Klocki hamulcowe, przód",
+          "plainName": "Okładziny, które ścierają się przy hamowaniu",
+          "brand": "TRW",
+          "partNumber": "GDB3592",
+          "quantityLabel": "1 komplet",
+          "price": 133.32,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        }
+      ],
+      "options": {
+        "aso": {
+          "id": "aso",
+          "label": "ASO Mazdy",
+          "shortLabel": "ASO",
+          "summary": "Autoryzowany serwis Mazdy. Oryginalne części i najwyższa cena.",
+          "total": {
+            "typical": 1950,
+            "min": 1700,
+            "max": 2200
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Oryginalne tarcze i klocki Mazdy",
+              "amount": {
+                "typical": 1350,
+                "min": 1180,
+                "max": 1520
+              },
+              "certainty": "estimated",
+              "source": "Oferty oryginalnych części Mazdy; cena tarcz oszacowana"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 1,5 godziny pracy",
+              "amount": {
+                "typical": 600,
+                "min": 520,
+                "max": 680
+              },
+              "certainty": "estimated",
+              "source": "Typowe stawki ASO popularnych marek"
+            }
+          ],
+          "caveat": "Nie mamy cennika ASO Mazdy dla Twojego modelu, więc cała kwota to szacunek."
+        },
+        "independent": {
+          "id": "independent",
+          "label": "Warsztat niezależny",
+          "shortLabel": "Warsztat",
+          "summary": "Zwykły warsztat. Sam kupuje części i je montuje.",
+          "total": {
+            "typical": 850,
+            "min": 650,
+            "max": 1000
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Zamienniki kupione przez warsztat",
+              "amount": {
+                "typical": 610,
+                "min": 470,
+                "max": 720
+              },
+              "certainty": "estimated",
+              "source": "Ceny części w sklepach plus typowa marża warsztatu"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 1,5 godziny pracy",
+              "amount": {
+                "typical": 240,
+                "min": 180,
+                "max": 280
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Ceny różnią się między miastami. W dużym mieście będzie bliżej górnej granicy."
+        },
+        "ownParts": {
+          "id": "ownParts",
+          "label": "Własne części + montaż",
+          "shortLabel": "Własne części",
+          "summary": "Kupujesz części u nas, a warsztat tylko je montuje.",
+          "total": {
+            "typical": 760,
+            "min": 690,
+            "max": 850
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Tarcze i klocki TRW z Autofixer",
+              "amount": {
+                "typical": 483.06,
+                "min": 483.06,
+                "max": 483.06
+              },
+              "certainty": "certain",
+              "source": "Cena z pl.autofixer.com, 18 grudnia 2026"
+            },
+            {
+              "id": "labour",
+              "label": "Montaż",
+              "detail": "Warsztat montuje Twoje części",
+              "amount": {
+                "typical": 275,
+                "min": 205,
+                "max": 365
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Nie każdy warsztat montuje części klienta. Zapytaj przed wizytą."
+        }
+      },
+      "explanation": {
+        "intros": [
+          "Sprawdziłem, skąd bierze się ta kwota. Oto co wiem na pewno, a co tylko szacuję.",
+          "Już tłumaczę tę cenę. Przy każdym zdaniu zaznaczam, czy to pewne, czy szacunek.",
+          "Rozbijmy tę kwotę na części. Powiem Ci, na ile jestem pewien każdej z nich.",
+          "Policzyłem to dla Twojej Mazdy. Część liczb jest pewna, część to szacunek. Rozdzielam je.",
+          "Ta kwota to nie zgadywanie, ale też nie wycena. Pokażę Ci, z czego się składa."
+        ],
+        "claims": [
+          {
+            "id": "history",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Twoja historia serwisowa",
+            "variants": [
+              "Klocki z przodu były wymieniane przy {lastKm}. Od tego czasu Twoje auto przejechało {kmSince}.",
+              "Ostatnia wymiana klocków z przodu: {lastKm}. Do dziś przybyło {kmSince}."
+            ]
+          },
+          {
+            "id": "wear",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Typowa trwałość klocków w autach tej klasy",
+            "variants": [
+              "Klocki zwykle wystarczają na {lifeRange}, więc Twoje są najpewniej blisko końca. Dokładnie oceni to mechanik.",
+              "Przy takim przebiegu klocki są zwykle mocno zużyte. Nie widzę ich, więc to szacunek. Mechanik sprawdzi to w minutę."
+            ]
+          },
+          {
+            "id": "discs",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Typowa praktyka warsztatów",
+            "variants": [
+              "Tarcze masz jeszcze fabryczne. Przy takim przebiegu zwykle wymienia się je razem z klockami.",
+              "Fabryczne tarcze po ponad 110 tys. km zwykle też są do wymiany. Razem z klockami wychodzi taniej niż osobno."
+            ]
+          },
+          {
+            "id": "fit",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Sprawdzone po VIN",
+            "variants": [
+              "Twoja wersja ma z przodu tarcze 280 mm. Mocniejsze wersje mają 295 mm i te by nie pasowały. Komplet dobraliśmy po numerze VIN.",
+              "Do Twojej Mazdy pasują tarcze 280 mm, nie 295 mm jak w mocniejszych wersjach. Sprawdziliśmy to po numerze VIN."
+            ]
+          },
+          {
+            "id": "parts-price",
+            "appliesTo": "ownParts",
+            "certainty": "certain",
+            "source": "Cena z pl.autofixer.com, 18 grudnia 2026",
+            "variants": [
+              "Komplet, czyli dwie tarcze i klocki TRW, kosztuje u nas {partsPrice}. To cena ze sklepu, nie szacunek.",
+              "Części kupujesz u nas za {partsPrice}. Tę liczbę znamy dokładnie."
+            ]
+          },
+          {
+            "id": "own-fitting",
+            "appliesTo": "ownParts",
+            "certainty": "estimated",
+            "source": "Cenniki warsztatów niezależnych, jesień 2026",
+            "variants": [
+              "Za sam montaż warsztat weźmie zwykle {labourRange}. Część warsztatów dolicza trochę, gdy przynosisz własne części.",
+              "Montaż to zwykle {labourRange}. Niektóre warsztaty liczą drożej za części klienta."
+            ]
+          },
+          {
+            "id": "own-warranty",
+            "appliesTo": "ownParts",
+            "certainty": "certain",
+            "source": "FAQ Autofixer: gwarancja i reklamacje",
+            "variants": [
+              "Zachowaj paragon z warsztatu. Reklamacja może zostać odrzucona, jeśli nie potwierdzisz, że części montował warsztat.",
+              "Poproś warsztat o paragon za montaż. Bez niego trudniej o reklamację części."
+            ]
+          },
+          {
+            "id": "own-honest",
+            "appliesTo": "ownParts",
+            "certainty": "estimated",
+            "source": "Porównanie z szacunkiem dla warsztatu",
+            "variants": [
+              "Względem warsztatu oszczędzasz około {saving}. Zyskujesz też co innego: wiesz, co trafia do auta, i ponad połowa tej kwoty jest pewna.",
+              "To około {saving} taniej niż w warsztacie. A większość tej kwoty znasz z góry."
+            ]
+          },
+          {
+            "id": "ind-parts",
+            "appliesTo": "independent",
+            "certainty": "estimated",
+            "source": "Ceny części w sklepach plus typowa marża warsztatu",
+            "variants": [
+              "Warsztat zwykle sam kupuje części i dolicza marżę. Za podobny komplet policzy około {parts}.",
+              "Części kupi warsztat. Z jego marżą to około {parts}."
+            ]
+          },
+          {
+            "id": "ind-labour",
+            "appliesTo": "independent",
+            "certainty": "estimated",
+            "source": "Cenniki warsztatów niezależnych, jesień 2026",
+            "variants": [
+              "Wymiana zajmuje około 1,5 godziny. W niezależnym warsztacie to zwykle {labourRange}.",
+              "Robocizna to około 1,5 godziny pracy, czyli zwykle {labourRange}. W dużym mieście więcej."
+            ]
+          },
+          {
+            "id": "aso-source",
+            "appliesTo": "aso",
+            "certainty": "estimated",
+            "source": "Typowe stawki ASO i ceny oryginalnych części",
+            "variants": [
+              "Nie znalazłem cennika ASO Mazdy dla Twojego modelu. Liczę z typowych stawek ASO i cen oryginalnych części.",
+              "Nie mam cennika ASO ani faktur za taką wymianę. To szacunek z typowych stawek i cen części."
+            ]
+          },
+          {
+            "id": "aso-parts",
+            "appliesTo": "aso",
+            "certainty": "estimated",
+            "source": "Oferty oryginalnych części Mazdy; cena tarcz oszacowana",
+            "variants": [
+              "ASO montuje oryginalne części Mazdy. Komplet kosztuje tam około {parts}, ponad dwa razy więcej niż dobre zamienniki.",
+              "Oryginalne tarcze i klocki Mazdy to około {parts}. Dobre zamienniki kosztują mniej niż połowę."
+            ]
+          },
+          {
+            "id": "aso-labour",
+            "appliesTo": "aso",
+            "certainty": "estimated",
+            "source": "Typowe stawki ASO popularnych marek",
+            "variants": [
+              "Godzina pracy w ASO kosztuje zwykle 310–470 zł, więc za samą wymianę zapłacisz około {labour}.",
+              "Robocizna w ASO jest ponad dwa razy droższa niż w zwykłym warsztacie. Tu wyjdzie około {labour}."
+            ]
+          },
+          {
+            "id": "total",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Suma powyższych",
+            "variants": [
+              "Razem wychodzi {totalRange}, najczęściej około {total}.",
+              "Stąd kwota około {total}. Realnie zapłacisz między {totalMin} a {totalMax}."
+            ]
+          }
+        ],
+        "closers": [
+          "Chcesz dokładnej kwoty? Poproś warsztat o wycenę przed wizytą. Wtedy szacunek zamieni się w pewność.",
+          "Po pierwszej wycenie z warsztatu poprawię ten szacunek.",
+          "Jeśli mechanik powie, że klocki jeszcze wytrzymają, tym lepiej. Przesunę tę wymianę w czasie.",
+          "Nie musisz znać się na autach. Wystarczy, że pokażesz mechanikowi tę listę."
+        ]
+      }
+    },
+    {
+      "id": "service-120k",
+      "title": "Przegląd na 120 000 km",
+      "subtitle": "Olej, filtry i świece",
+      "why": "Świeży olej chroni silnik. Nowe świece i filtry pomagają mu równo pracować.",
+      "icon": "service",
+      "due": {
+        "urgency": "upcoming",
+        "label": "w marcu 2027 lub przy 120 000 km",
+        "inKm": 7600,
+        "byMonth": "2027-03",
+        "certainty": "certain",
+        "basis": "Mazda zaleca przegląd co 20 000 km albo co 12 miesięcy. Ostatni był w marcu 2026 przy 100 000 km."
+      },
+      "parts": [
+        {
+          "id": "oil",
+          "name": "Olej silnikowy 0W-20, 5 l",
+          "plainName": "Olej, który smaruje silnik",
+          "brand": "Motul",
+          "partNumber": "8100 Eco-lite 0W-20",
+          "quantityLabel": "5 l",
+          "price": 327.25,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        },
+        {
+          "id": "oil-filter",
+          "name": "Filtr oleju",
+          "plainName": "Zatrzymuje zanieczyszczenia z oleju",
+          "brand": "MANN-FILTER",
+          "partNumber": "W 6018",
+          "quantityLabel": "1 szt.",
+          "price": 39.69,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        },
+        {
+          "id": "plugs",
+          "name": "Świece zapłonowe",
+          "plainName": "Zapalają paliwo w silniku",
+          "brand": "NGK",
+          "partNumber": "ILKAR7L11",
+          "quantityLabel": "4 szt.",
+          "price": 339.64,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        },
+        {
+          "id": "air-filter",
+          "name": "Filtr powietrza",
+          "plainName": "Czyści powietrze dla silnika",
+          "brand": "Bosch",
+          "partNumber": "F 026 400 457",
+          "quantityLabel": "1 szt.",
+          "price": 47.67,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "standard"
+        },
+        {
+          "id": "cabin-filter",
+          "name": "Filtr kabinowy",
+          "plainName": "Czyści powietrze, którym oddychasz w aucie",
+          "brand": "MANN-FILTER",
+          "partNumber": "CU 24 009",
+          "quantityLabel": "1 szt.",
+          "price": 64.83,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "standard"
+        }
+      ],
+      "options": {
+        "aso": {
+          "id": "aso",
+          "label": "ASO Mazdy",
+          "shortLabel": "ASO",
+          "summary": "Autoryzowany serwis Mazdy. Oryginalne części i najwyższa cena.",
+          "total": {
+            "typical": 2750,
+            "min": 2350,
+            "max": 3300
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Oryginalny olej, filtry i świece Mazdy",
+              "amount": {
+                "typical": 1250,
+                "min": 1050,
+                "max": 1500
+              },
+              "certainty": "estimated",
+              "source": "Faktury z ASO Mazdy za podobny model, 2021–2023, przeliczone na dzisiejsze ceny"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Przegląd i wymiana świec",
+              "amount": {
+                "typical": 1500,
+                "min": 1300,
+                "max": 1800
+              },
+              "certainty": "estimated",
+              "source": "Faktury z ASO Mazdy za podobny model, 2021–2023, przeliczone na dzisiejsze ceny"
+            }
+          ],
+          "caveat": "Nie mamy cennika ASO Mazdy dla Twojego modelu, więc cała kwota to szacunek."
+        },
+        "independent": {
+          "id": "independent",
+          "label": "Warsztat niezależny",
+          "shortLabel": "Warsztat",
+          "summary": "Zwykły warsztat. Sam kupuje części i je montuje.",
+          "total": {
+            "typical": 1050,
+            "min": 880,
+            "max": 1250
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Olej, filtry i świece kupione przez warsztat",
+              "amount": {
+                "typical": 700,
+                "min": 600,
+                "max": 820
+              },
+              "certainty": "estimated",
+              "source": "Ceny części w sklepach plus typowa marża warsztatu"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 2 godzin pracy",
+              "amount": {
+                "typical": 350,
+                "min": 280,
+                "max": 430
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Ceny różnią się między miastami. W dużym mieście będzie bliżej górnej granicy."
+        },
+        "ownParts": {
+          "id": "ownParts",
+          "label": "Własne części + montaż",
+          "shortLabel": "Własne części",
+          "summary": "Kupujesz części u nas, a warsztat tylko je montuje.",
+          "total": {
+            "typical": 1090,
+            "min": 1010,
+            "max": 1200
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Olej, filtry i świece z Autofixer",
+              "amount": {
+                "typical": 819.08,
+                "min": 819.08,
+                "max": 819.08
+              },
+              "certainty": "certain",
+              "source": "Cena z pl.autofixer.com, 18 grudnia 2026"
+            },
+            {
+              "id": "labour",
+              "label": "Montaż",
+              "detail": "Warsztat montuje Twoje części",
+              "amount": {
+                "typical": 270,
+                "min": 190,
+                "max": 380
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Tu własne części nie wychodzą taniej. Warsztat zwykle kupuje olej taniej niż klient."
+        }
+      },
+      "explanation": {
+        "intros": [
+          "Ten przegląd wynika z kalendarza Mazdy. Termin jest pewny, cena to szacunek.",
+          "Tu sprawa jest prosta: producent mówi, kiedy. Ja szacuję, za ile.",
+          "Policzyłem przegląd dla Twojej Mazdy. Zaznaczam, co jest pewne, a co szacuję."
+        ],
+        "claims": [
+          {
+            "id": "schedule",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Instrukcja obsługi Mazdy",
+            "variants": [
+              "Mazda zaleca przegląd co 20 000 km albo co 12 miesięcy. Ostatni był w marcu 2026, więc następny wypada w marcu 2027.",
+              "Przegląd robi się co 20 000 km lub raz w roku. U Ciebie termin mija w marcu 2027."
+            ]
+          },
+          {
+            "id": "plugs",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Instrukcja obsługi Mazdy",
+            "variants": [
+              "Przy 120 000 km Mazda każe też wymienić świece zapłonowe. Dlatego ten przegląd jest droższy niż zwykle.",
+              "Tym razem dochodzą świece zapłonowe. Wymienia się je raz na 120 000 km."
+            ]
+          },
+          {
+            "id": "parts-price",
+            "appliesTo": "ownParts",
+            "certainty": "certain",
+            "source": "Cena z pl.autofixer.com, 18 grudnia 2026",
+            "variants": [
+              "Olej, trzy filtry i cztery świece kosztują u nas {partsPrice}. To cena ze sklepu.",
+              "Komplet części na ten przegląd to u nas {partsPrice}. Tę liczbę znamy dokładnie."
+            ]
+          },
+          {
+            "id": "own-fitting",
+            "appliesTo": "ownParts",
+            "certainty": "estimated",
+            "source": "Cenniki warsztatów niezależnych, jesień 2026",
+            "variants": [
+              "Za montaż warsztat weźmie zwykle {labourRange}.",
+              "Sama robocizna to zwykle {labourRange}."
+            ]
+          },
+          {
+            "id": "ind",
+            "appliesTo": "independent",
+            "certainty": "estimated",
+            "source": "Ceny części i stawki warsztatów, jesień 2026",
+            "variants": [
+              "Warsztat policzy części z marżą, około {parts}, i robociznę, około {labour}.",
+              "Części z marżą warsztatu to około {parts}, a praca około {labour}."
+            ]
+          },
+          {
+            "id": "aso",
+            "appliesTo": "aso",
+            "certainty": "estimated",
+            "source": "Faktury z ASO Mazdy za podobny model, 2021–2023",
+            "variants": [
+              "Nie mam cennika ASO dla Twojego modelu. Liczę na podstawie faktur za przegląd podobnej Mazdy i dzisiejszych cen.",
+              "Cennika ASO nie znalazłem. Opieram się na prawdziwych fakturach za podobny model i doliczam wzrost cen."
+            ]
+          },
+          {
+            "id": "total",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Suma powyższych",
+            "variants": [
+              "Razem wychodzi {totalRange}, najczęściej około {total}.",
+              "Stąd kwota około {total}. Realnie zapłacisz między {totalMin} a {totalMax}."
+            ]
+          }
+        ],
+        "closers": [
+          "Możesz kupić części już teraz i mieć je gotowe na marzec.",
+          "Przypomnę Ci o tym miesiąc przed terminem.",
+          "Po pierwszej wycenie z warsztatu poprawię ten szacunek."
+        ]
+      }
+    },
+    {
+      "id": "brake-fluid",
+      "title": "Płyn hamulcowy",
+      "subtitle": "Wymiana płynu",
+      "why": "Stary płyn chłonie wodę i hamulce słabną przy mocnym hamowaniu.",
+      "icon": "fluid",
+      "due": {
+        "urgency": "upcoming",
+        "label": "w marcu 2027",
+        "byMonth": "2027-03",
+        "certainty": "certain",
+        "basis": "Mazda zaleca wymianę co 2 lata. Ostatnia była w marcu 2025."
+      },
+      "parts": [
+        {
+          "id": "fluid",
+          "name": "Płyn hamulcowy DOT 4, 1 l",
+          "plainName": "Płyn, który przenosi nacisk z pedału na hamulce",
+          "brand": "ATE",
+          "partNumber": "03.9901-5802.2",
+          "quantityLabel": "1 l",
+          "price": 42.79,
+          "fitsCar": true,
+          "fitLabel": "Pasuje do Twojego auta (sprawdzone po VIN)",
+          "tier": "premium"
+        }
+      ],
+      "options": {
+        "aso": {
+          "id": "aso",
+          "label": "ASO Mazdy",
+          "shortLabel": "ASO",
+          "summary": "Autoryzowany serwis Mazdy. Oryginalne części i najwyższa cena.",
+          "total": {
+            "typical": 340,
+            "min": 280,
+            "max": 400
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Płyn hamulcowy z ASO",
+              "amount": {
+                "typical": 90,
+                "min": 80,
+                "max": 100
+              },
+              "certainty": "estimated",
+              "source": "Faktura z ASO Mazdy z 2022 roku, przeliczona na dzisiejsze ceny"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 45 minut pracy",
+              "amount": {
+                "typical": 250,
+                "min": 200,
+                "max": 300
+              },
+              "certainty": "estimated",
+              "source": "Typowe stawki ASO popularnych marek"
+            }
+          ],
+          "caveat": "Nie mamy cennika ASO Mazdy dla Twojego modelu, więc cała kwota to szacunek."
+        },
+        "independent": {
+          "id": "independent",
+          "label": "Warsztat niezależny",
+          "shortLabel": "Warsztat",
+          "summary": "Zwykły warsztat. Sam kupuje części i je montuje.",
+          "total": {
+            "typical": 190,
+            "min": 150,
+            "max": 250
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Płyn kupiony przez warsztat",
+              "amount": {
+                "typical": 45,
+                "min": 35,
+                "max": 55
+              },
+              "certainty": "estimated",
+              "source": "Ceny płynu w sklepach plus typowa marża warsztatu"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 45 minut pracy",
+              "amount": {
+                "typical": 145,
+                "min": 115,
+                "max": 195
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów, styczeń 2026"
+            }
+          ],
+          "caveat": "Ceny różnią się między miastami. W dużym mieście będzie bliżej górnej granicy."
+        },
+        "ownParts": {
+          "id": "ownParts",
+          "label": "Własne części + montaż",
+          "shortLabel": "Własne części",
+          "summary": "Kupujesz części u nas, a warsztat tylko je montuje.",
+          "total": {
+            "typical": 190,
+            "min": 145,
+            "max": 235
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Płyn ATE z Autofixer",
+              "amount": {
+                "typical": 42.79,
+                "min": 42.79,
+                "max": 42.79
+              },
+              "certainty": "certain",
+              "source": "Cena z pl.autofixer.com, 18 grudnia 2026"
+            },
+            {
+              "id": "labour",
+              "label": "Montaż",
+              "detail": "Warsztat wymienia płyn",
+              "amount": {
+                "typical": 145,
+                "min": 100,
+                "max": 190
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów, styczeń 2026"
+            }
+          ],
+          "caveat": "Własny płyn prawie nic nie oszczędza. Tu liczy się głównie robocizna."
+        }
+      },
+      "explanation": {
+        "intros": [
+          "To mała rzecz, ale z terminem. Już pokazuję, skąd ta kwota.",
+          "Termin jest pewny, bo wynika z zaleceń Mazdy. Cenę szacuję."
+        ],
+        "claims": [
+          {
+            "id": "schedule",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Instrukcja obsługi Mazdy",
+            "variants": [
+              "Mazda zaleca wymianę płynu hamulcowego co 2 lata. Ostatnia była w marcu 2025.",
+              "Płyn hamulcowy wymienia się co 2 lata. U Ciebie termin mija w marcu 2027."
+            ]
+          },
+          {
+            "id": "mostly-labour",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Cenniki warsztatów, styczeń 2026",
+            "variants": [
+              "Sam płyn jest tani. Większość tej kwoty to praca mechanika, około {labour}.",
+              "Płacisz głównie za robociznę, około {labour}. Płyn to drobna część."
+            ]
+          },
+          {
+            "id": "total",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Suma powyższych",
+            "variants": [
+              "Razem wychodzi {totalRange}, najczęściej około {total}.",
+              "Stąd kwota około {total}. Realnie zapłacisz między {totalMin} a {totalMax}."
+            ]
+          }
+        ],
+        "closers": [
+          "Najwygodniej zrobić to razem z marcowym przeglądem.",
+          "Przypomnę Ci o tym miesiąc przed terminem."
+        ]
+      }
+    },
+    {
+      "id": "battery",
+      "title": "Akumulator",
+      "subtitle": "Nowy akumulator do aut ze start-stopem",
+      "why": "Bez niego auto nie odpali. Najczęściej zawodzi w mroźny poranek.",
+      "icon": "battery",
+      "due": {
+        "urgency": "later",
+        "label": "tej albo następnej zimy",
+        "certainty": "estimated",
+        "basis": "Akumulator ma 5 lat. W autach ze start-stopem zwykle wytrzymuje 4–7 lat."
+      },
+      "parts": [],
+      "options": {
+        "aso": {
+          "id": "aso",
+          "label": "ASO Mazdy",
+          "shortLabel": "ASO",
+          "summary": "Autoryzowany serwis Mazdy. Oryginalne części i najwyższa cena.",
+          "total": {
+            "typical": 1100,
+            "min": 950,
+            "max": 1300
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Oryginalny akumulator Mazdy",
+              "amount": {
+                "typical": 950,
+                "min": 830,
+                "max": 1120
+              },
+              "certainty": "estimated",
+              "source": "Szacunek na podstawie cen oryginalnych części"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Wymiana i ustawienie start-stopu",
+              "amount": {
+                "typical": 150,
+                "min": 120,
+                "max": 180
+              },
+              "certainty": "estimated",
+              "source": "Typowe stawki ASO popularnych marek"
+            }
+          ],
+          "caveat": "Nie znalazłem żadnej ceny akumulatora w ASO Mazdy. To najsłabszy szacunek na tej liście."
+        },
+        "independent": {
+          "id": "independent",
+          "label": "Warsztat niezależny",
+          "shortLabel": "Warsztat",
+          "summary": "Zwykły warsztat. Sam kupuje części i je montuje.",
+          "total": {
+            "typical": 640,
+            "min": 580,
+            "max": 700
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Akumulator kupiony przez warsztat",
+              "amount": {
+                "typical": 570,
+                "min": 530,
+                "max": 610
+              },
+              "certainty": "estimated",
+              "source": "Ceny akumulatorów w sklepach plus typowa marża warsztatu"
+            },
+            {
+              "id": "labour",
+              "label": "Robocizna",
+              "detail": "Około 30 minut pracy",
+              "amount": {
+                "typical": 70,
+                "min": 50,
+                "max": 90
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Ceny różnią się między miastami. W dużym mieście będzie bliżej górnej granicy."
+        },
+        "ownParts": {
+          "id": "ownParts",
+          "label": "Własne części + montaż",
+          "shortLabel": "Własne części",
+          "summary": "Kupujesz akumulator sam, a warsztat go montuje.",
+          "total": {
+            "typical": 600,
+            "min": 520,
+            "max": 660
+          },
+          "lines": [
+            {
+              "id": "parts",
+              "label": "Części",
+              "detail": "Akumulator EFB kupiony w sklepie",
+              "amount": {
+                "typical": 530,
+                "min": 480,
+                "max": 560
+              },
+              "certainty": "estimated",
+              "source": "Ceny akumulatorów EFB w sklepach internetowych"
+            },
+            {
+              "id": "labour",
+              "label": "Montaż",
+              "detail": "Warsztat montuje Twój akumulator",
+              "amount": {
+                "typical": 70,
+                "min": 40,
+                "max": 100
+              },
+              "certainty": "estimated",
+              "source": "Cenniki warsztatów niezależnych, jesień 2026"
+            }
+          ],
+          "caveat": "Tego akumulatora nie mamy jeszcze w ofercie, więc tu także cena części to szacunek."
+        }
+      },
+      "explanation": {
+        "intros": [
+          "Tu zgaduję najbardziej, więc mówię to wprost. Oto co wiem.",
+          "Akumulatora nie da się przewidzieć co do miesiąca. Pokażę Ci, na czym opieram szacunek."
+        ],
+        "claims": [
+          {
+            "id": "age",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Twoja historia serwisowa",
+            "variants": [
+              "Twój akumulator był wymieniany w 2021 roku, więc ma 5 lat.",
+              "Akumulator w Twoim aucie pochodzi z 2021 roku."
+            ]
+          },
+          {
+            "id": "life",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Typowa trwałość akumulatorów EFB",
+            "variants": [
+              "W autach ze start-stopem akumulator zwykle wytrzymuje 4–7 lat. Twój jest w tym przedziale.",
+              "Taki akumulator żyje zwykle 4–7 lat. Pierwszy znak końca: start-stop przestaje działać."
+            ]
+          },
+          {
+            "id": "fit",
+            "appliesTo": "all",
+            "certainty": "certain",
+            "source": "Sprawdzone po VIN",
+            "variants": [
+              "Twoja Mazda ma start-stop, więc potrzebuje wzmocnionego akumulatora EFB. Zwykły by nie wystarczył.",
+              "Do Twojego auta pasuje tylko akumulator EFB, bo ma start-stop. Sprawdziliśmy to po numerze VIN."
+            ]
+          },
+          {
+            "id": "total",
+            "appliesTo": "all",
+            "certainty": "estimated",
+            "source": "Suma powyższych",
+            "variants": [
+              "Razem wychodzi {totalRange}, najczęściej około {total}.",
+              "Stąd kwota około {total}. Realnie zapłacisz między {totalMin} a {totalMax}."
+            ]
+          }
+        ],
+        "closers": [
+          "Jeśli start-stop przestanie działać, daj mi znać. To zwykle pierwszy sygnał.",
+          "Warsztat może zmierzyć stan akumulatora za darmo przy okazji innej wizyty."
+        ]
+      }
+    }
+  ]
+}
